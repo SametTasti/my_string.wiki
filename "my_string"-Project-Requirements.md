@@ -17,7 +17,6 @@
 >>     1. __D_0.0_HF_0.1.5.2__ - Assignment and Copy: Facilitate assignment and copy operations for “my_mutable_string” and “my_immutable_string” objects.
 >>     1. __D_0.0_HF_0.1.5.3__ - Element Access: Provide methods to access specific elements, as well as front and back elements of the “my_mutable_string” and “my_immutable_string” objects.
 >>     1. __D_0.0_HF_0.1.5.4__ - C-Style String Conversion: Allow conversion to a C-style string from “my_mutable_string” (as “char*”) and “my_immutable_string” (as “const char*”) objects.
->>     1. __D_0.0_HF_0.1.5.5__ - Iterators: Offer iterators to navigate from the beginning to the end of the “my_mutable_string” and “my_immutable_string” objects.
 >>     1. __D_0.0_HF_0.1.5.6__ - Utility Methods: Include functions to check if the “my_mutable_string” and “my_immutable_string” are empty, determine the length of the “my_mutable_string” and “my_immutable_string” and clear the  “my_mutable_string” and “my_immutable_string”.
 >>     1. __D_0.0_HF_0.1.5.7__ - Modification Methods: Enable inserting, appending (pushing a character to the back), and removing (popping a character from the back) operations on the “my_mutable_string”.
 >>     1. __D_0.0_HF_0.1.5.8__ - String Manipulation: Provide capabilities to replace a portion of the  “my_mutable_string” and “my_immutable_string”, swap contents between “my_mutable_string”, “my_immutable_string” and other strings, find substrings and erase parts of or the entire  “my_mutable_string” and “my_immutable_string” objects.
